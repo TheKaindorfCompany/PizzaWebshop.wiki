@@ -23,7 +23,7 @@ contains the ingredients of the product with a id, name, amount, picture_name, p
 
 ***
 
-### PizzaIngredients
+### ProductIngredients
 Ingredients on Pizza - solve M-N Relationship (both attributes are a combined PK)
 * pizza_id [NUMBER] FK
 * ingredient_id [NUMBER] FK
