@@ -6,7 +6,7 @@
 
 Dear Team!
 
-Pleas visit your pages and answer the question(s) mindful, detailed and true.
+Please visit your pages and answer the question(s) mindful, detailed and true.
 
 Regards,
 Admin Team
