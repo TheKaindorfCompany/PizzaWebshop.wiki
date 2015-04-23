@@ -38,10 +38,10 @@ Which entities do you need?
 * laengengrad     NUMBER(12,9)
 * breitengrad     NUMBER(12,9)
 
-## Newsletter
-*newsletterID    NUMBER(4)      PRIMARY KEY
-*restaurantID    NUMBER(4)      PRIMARY KEY, FOREIGN
-*text            VARCHAR(40)   
+### Newsletter
+* newsletterID    NUMBER(4)      PRIMARY KEY
+* restaurantID    NUMBER(4)      PRIMARY KEY, FOREIGN
+* text            VARCHAR(40)   
 
 ### Discount
 * discountID      NUMBER(4)      PRIMARY KEY
