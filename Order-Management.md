@@ -8,10 +8,17 @@ Which entities do you need?
 
 ***
 
-### Entity Name
-Entity Description
-* Attribut
-* Attribut
-* Attribut
+### Restaurant
+A restaurant and its exact location.
+* Name
+* Owner
+* Coordinates
+
+***
+
+### Product
+A product in a users shopping cart.
+* Name
+* Price
 
 ***
