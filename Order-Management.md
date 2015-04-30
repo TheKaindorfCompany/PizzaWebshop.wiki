@@ -16,6 +16,14 @@ A restaurant and its exact location.
 
 ***
 
+### Order
+A sort of shopping cart that contains multiple orders.
+* Restaurant
+* Products
+* User
+
+***
+
 ### Product
 A product in a users shopping cart.
 * Name
