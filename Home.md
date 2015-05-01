@@ -4,12 +4,12 @@
 
 ***
 
-Dear Team!
+Dear Teams!
 
 Please visit your pages and answer the question(s) mindful, detailed and true.
 
 Regards,
-Admin Team
+your Admin Team
 
 ***
 
